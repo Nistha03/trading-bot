@@ -1,0 +1,2 @@
+2026-05-01 21:01:07,163 - INFO - Order placed: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None, 'orderId': 721357, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 69747.92}
+2026-05-01 21:09:24,047 - INFO - Order placed: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 60000.0, 'orderId': 354917, 'status': 'NEW', 'executedQty': 0.001, 'avgPrice': 60000.0}
